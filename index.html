@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SPIT Viewer</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #404040; font-family: Arial, sans-serif; }
+    #toolbar {
+      position: sticky;
+      top: 0;
+      background: #323639;
+      color: white;
+      padding: 10px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 10;
+    }
+    #toolbar span { font-size: 13px; color: #ccc; }
+    .btn {
+      background: #4a90d9;
+      color: white;
+      border: none;
+      padding: 7px 12px;
+      border-radius: 4px;
+      font-size: 13px;
+      text-decoration: none;
+    }
+    #pages {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 12px 8px;
+      gap: 10px;
+    }
+    #pages img {
+      max-width: 100%;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+      background: white;
+    }
+  </style>
+</head>
+<body>
+
+<div id="toolbar">
+  <span>📄 Analisis_peluang usaha.pdf</span>
+  <a href="Analisis_peluang usaha.pdf" download class="btn">⬇ Download</a>
+</div>
+
+<div id="pages">
+  <!-- Ganti angka 14 sesuai jumlah halaman PDF kamu -->
+  <img src="Analisis_peluang_1.webp" loading="lazy">
+  <img src="Analisis_peluang_2.webp" loading="lazy">
+  <img src="Analisis_peluang_3.webp" loading="lazy">
+  <img src="Analisis_peluang_4.webp" loading="lazy">
+  <img src="Analisis_peluang_5.webp" loading="lazy">
+  <img src="Analisis_peluang_6.webp" loading="lazy">
+  <img src="Analisis_peluang_7.webp" loading="lazy">
+  <img src="Analisis_peluang_8.webp" loading="lazy">
+  <img src="Analisis_peluang_9.webp" loading="lazy">
+  <img src="Analisis_peluang_10.webp" loading="lazy">
+  <img src="Analisis_peluang_11.webp" loading="lazy">
+  <img src="Analisis_peluang_12.webp" loading="lazy">
+  <img src="Analisis_peluang_13.webp" loading="lazy">
+  <img src="Analisis_peluang_14.webp" loading="lazy">
+</div>
+
+</body>
+</html>
